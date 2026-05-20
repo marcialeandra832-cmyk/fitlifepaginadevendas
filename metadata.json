@@ -1,0 +1,6 @@
+{
+  "name": "FitLife Planner",
+  "description": "Um planejador inteligente de refeições, macros e saúde que calcula gastos energéticos, gera rotinas alimentares com Inteligência Artificial Gemini e organiza receitas, listas de compras e controle hídrico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
